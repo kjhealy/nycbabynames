@@ -1,7 +1,7 @@
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
-# nycbabynames <img src="man/figures/nycbabynames.png" align="right" width="360">
+# nycbabynames <img src="man/figures/nycbabynames.png" align="right" width="224">
 
 <!-- badges: start -->
 

@@ -5,6 +5,10 @@ authors:
 url: https://kjhealy.github.io/nycbabynames/
 template:
   bootstrap: 5
+  opengraph:
+    image:
+      src: man/figures/nycbabynames.png
+      alt: "nycbabynames hex logo: a black-and-white photograph of a baby in a wire cage hung outside an apartment window."
   bslib:
     base_font: {google: "IBM Plex Sans"}
     heading_font: {google: "IBM Plex Sans"}
